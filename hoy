@@ -1,0 +1,147 @@
+#EXTM3U 
+#EXTINF:-1, ESPN 4
+http://181.78.12.119:16123/play/ch90/index.m3u8
+#EXTINF:-1, CNN
+http://181.78.12.119:16123/play/ch73/index.m3u8
+#EXTINF:-1, ESPN 7
+http://181.78.12.119:16123/play/ch20/index.m3u8
+#EXTINF:-1, ESPN 6
+http://181.78.12.119:16123/play/ch21/index.m3u8
+#EXTINF:-1, ESPN 
+http://181.78.12.119:16123/play/ch16/index.m3u8
+#EXTINF:-1, ESPN 2
+http://181.78.12.119:16123/play/ch17/index.m3u8
+#EXTINF:-1, ESPN 5
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1, EVENTO 1
+http://38.188.186.47:4000/play/a03r/index.m3u8
+#EXTINF:-1, SKY LA LIGA
+http://177.10.184.60:8002/play/a01d/index.m3u8
+#EXTINF:-1, SKY LA LIGA OP2
+http://190.61.101.11:7050/play/a04g
+#EXTINF:-1, SKY LA LIGA OP3
+http://201.190.41.246:8822/play/a02h
+#EXTINF:-1, FUTV
+http://186.33.25.234:8125/play/a0cn/index.m3u8 
+#EXTINF:-1, TD+
+http://190.105.128.198:5800/play/a02g
+#EXTINF:-1, TD+ 2
+http://190.105.128.198:5800/play/a02h
+#EXTINF:-1, BEINSPORT XTRA Ñ
+https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8
+#EXTINF:-1, BEINSPORT USA
+http://23.237.104.106:8080/USA_BEIN/index.m3u8
+#EXTINF:-1, BEINSPORT ENG
+https://ir14.livekadeh.com/hls2/bein1.m3u8
+#EXTINF:-1, ESPN 
+http://190.238.43.117:9000/play/a0d6/index.m3u8
+#EXTINF:-1, ESPN BRASIL 
+http://190.83.85.68:80/espn/index.m3u8
+#EXTINF:-1, ESPN COL
+http://177.234.249.178:8888/ESPN/index.m3u8
+#EXTINF:-1, ESPN 2 
+http://181.224.255.210:8001/play/a0oj/index.m3u8
+#EXTINF:-1, ESPN 2 OP2
+http://177.234.249.178:8888/ESPN2/index.m3u8
+#EXTINF:-1, ESPN 2 BRASIL 
+http://190.83.85.68:80/espn2/index.m3u8
+#EXTINF:-1, ESPN 3
+http://179.1.87.75:8098/play/a0hn/index.m3u8
+#EXTINF:-1, ESPN 3 BRASIL 
+http://190.83.85.68:80/espn3/index.m3u8
+#EXTINF:-1, ESPN 3 OP2
+http://177.234.249.178:8888/ESPN3/index.m3u8
+#EXTINF:-1, ESPN 4
+http://179.1.87.75:8098/play/a0fu/index.m3u8
+#EXTINF:-1, ESPN 4 BRASIL 
+http://190.83.85.68:80/espn4/index.m3u8
+#EXTINF:-1, ESPN 5
+http://181.224.255.210:8001/play/a0pr/index.m3u8
+#EXTINF:-1, ESPN 5 BRASIL 
+http://190.83.85.68:80/fox_sports_2/index.m3u8
+#EXTINF:-1, ESPN 6
+http://179.1.87.75:8098/play/a0up/index.m3u8
+#EXTINF:-1, ESPN 7
+http://181.224.255.210:8001/play/a0m5/index.m3u8
+#EXTINF:-1, FOX GT
+http://186.33.25.234:8125/play/a0e5/index.m3u8
+#EXTINF:-1, FOX HN
+http://45.166.93.156:9999/play/a0ek/index.m3u8
+#EXTINF:-1, FOX SPORT MX 
+http://190.61.101.11:7050/play/a08t/index.m3u8 
+#EXTINF:-1, FOX SPORT 2 
+http://179.1.87.75:8098/play/a0fg/index.m3u8
+#EXTINF:-1, FOX SPORT 3 MX
+http://200.115.120.1:8000/play/ca150/index.m3u8
+#EXTINF:-1, LIGA MAX
+http://179.1.87.75:8098/play/a0t4/index.m3u8
+#EXTINF:-1, DAZN 2
+http://23.237.104.106:8080/DAZN_2/index.m3u8
+#EXTINF:-1, DAZN 3
+http://23.237.104.106:8080/DAZN_3/index.m3u8
+#EXTINF:-1, DAZN 4
+http://23.237.104.106:8080/DAZN_4/index.m3u8
+#EXTINF:-1, CLARO SPORT 2
+http://186.33.25.234:8125/play/a07c
+#EXTINF:-1, FOXONE
+http://190.105.128.198:5800/play/a05p/index.m3u8 
+#EXTINF:-1, DIRECTV SPORT 
+http://181.224.255.210:8001/play/a0s8/index.m3u8
+#EXTINF:-1, DIRECTV SPORT PE
+http://181.65.191.173:8069/play/a08y
+#EXTINF:-1, DIRECTV SPORT 2
+http://38.224.175.2:8000/play/a066
+#EXTINF:-1, TNT SPORTS
+http://179.1.87.75:8098/play/a0u6/index.m3u8
+#EXTINF:-1, TNT SPORTS OP2
+http://38.44.109.41:8003/play/a0g4/index.m3u8
+#EXTINF:-1, WIN SPORT 
+http://179.1.87.75:8098/play/a0he/index.m3u8
+#EXTINF:-1, WIN SPORT +
+http://209.14.119.95:9080/play/a0h5
+#EXTINF:-1, DEPORTES TVC
+http://190.61.101.11:7050/play/a06t/index.m3u8
+#EXTINF:-1, TVC DEPORTES MX
+http://200.115.120.1:8000/play/ca069/index.m3u8
+#EXTINF:-1, FOX DEPORTES 
+http://186.33.25.234:8125/play/a04p/index.m3u8 
+#EXTINF:-1, REPRETEL 6
+http://186.33.25.234:8125/play/a09g
+#EXTINF:-1, REPRETEL 6 OP2
+http://190.61.101.11:7050/play/a07m/index.m3u8
+#EXTINF:-1, CANAL 6 NIC
+http://186.33.25.234:8125/play/a09c/index.m3u8
+#EXTINF:-1, CANAL 3 GUATE
+http://200.115.120.1:8000/play/ca03/index.m3u8
+#EXTINF:-1, CANAL 7 GUATE
+http://200.115.120.1:8000/play/ca07/index.m3u8
+#EXTINF:-1, CANAL 11 GUATE
+http://190.61.101.11:7050/play/a07g/index.m3u8
+#EXTINF:-1, CANAL 4     
+http://190.61.101.11:7050/play/a09b/index.m3u8
+#EXTINF:-1, CANAL 10 NICA 
+http://181.65.191.173:8069/play/a08u
+#EXTINF:-1, CHILEVISION
+http://179.1.87.75:8098/play/a0tw/index.m3u8
+#EXTINF:-1, CHILEVISION OP2
+http://200.115.120.1:8000/play/a017/index.m3u8
+#EXTINF:-1, FIFA+
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1, PELÍCULAS 
+http://38.224.175.2:8000/play/a0mb/index.m3u8
+#EXTINF:-1, TV ORION
+http://38.224.175.2:8000/play/a0nh/index.m3u8
+#EXTINF:-1, ALPHA TV
+http://38.224.175.2:8000/play/a0f2/index.m3u8
+#EXTINF:-1, TOP TV
+http://38.224.175.2:8000/play/a01q/index.m3u8
+#EXTINF:-1, ORBIT TV
+https://edge.essastream.com/orbittv/index.m3u8
+#EXTINF:-1, ESTRENOS
+http://38.137.192.250:8000/play/fe2s
+#EXTINF:-1, SULA TV
+https://tv.webmedialive.com/sulatv/live/playlist.m3u8
+#EXTINF:-1, STAR TV ES
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
+
+
